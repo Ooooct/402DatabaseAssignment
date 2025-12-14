@@ -1,0 +1,11 @@
+{
+  "sqltools.connections": [
+    {
+      "previewLimit": 50,
+      "driver": "SQLite",
+      "database": "${workspaceFolder:DBCoursework}/Database/data.db",
+      "name": "test"
+    }
+  ],
+  "sqltools.useNodeRuntime": true
+}
